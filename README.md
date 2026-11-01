@@ -1,3 +1,7 @@
+> **Deprecated — no longer maintained**
+>
+> FeatherCSS is retired. Do not use it for new projects. No further updates, bug fixes, or security fixes are planned. This repository remains available for historical reference.
+
 <a align="center" href="https://feathercss.elishaterada.com/"><img width="100%" src="https://raw.githubusercontent.com/elishaterada/feathercss/master/logo.png" alt="FeatherCSS - A Dark Mode ready minimalist CSS framework."></a>
 
 
